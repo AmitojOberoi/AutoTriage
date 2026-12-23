@@ -1,0 +1,17 @@
+project:
+  assessment_id: "local-lab"
+  project_name: "AI Web Security Assessment"
+
+scope:
+  authorized_hosts: []
+
+  permitted_scan_types:
+    - passive
+    - sast
+    - dependency
+
+  active_scanning_approved: false
+
+  max_requests_per_minute: 30
+
+  authentication_required: false
